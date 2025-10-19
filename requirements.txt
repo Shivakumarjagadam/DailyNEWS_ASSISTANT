@@ -1,0 +1,12 @@
+streamlit
+newspaper3k
+requests
+beautifulsoup4
+openai
+chromadb
+langchain
+tiktoken
+sentence-transformers
+torch
+lxml-html-clean
+pysqlite3-binary
